@@ -1,5 +1,5 @@
 //
-// Created by Christopher Vaughn on 10/24/25.
+// Edited by Gabriel Martinez on 11/03/2025
 //
 #include <sstream>
 #include "Song.h"
@@ -10,8 +10,8 @@
         return artist;
     }
 
-    // Override toString() from the Media base class.
-    std::string Song::toString() const{
+// Override toString() from the Media base class.
+std::string Song::toString() const{
         std::stringstream ss;
         ss << "Song: " << title
            << " | Artist: " << artist
@@ -19,7 +19,7 @@
         return ss.str();
     }
 
-    // Override play() to provide Song-specific behavior.
-    void Song::play() const {
+// Override play() to provide Song-specific behavior.
+void Song::play() const {
         std::cout << "🎵 Now playing: " << title << " by " << artist << " 🎵" << std::endl;
     }
